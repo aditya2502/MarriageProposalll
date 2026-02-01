@@ -1,0 +1,90 @@
+═══════════════════════════════════════════════════════
+   🚀 DEPLOY TO GITHUB - FOLLOW THESE STEPS 💖
+═══════════════════════════════════════════════════════
+
+GitHub should be opening in your browser now!
+
+───────────────────────────────────────────────────────
+
+STEP 1: Sign In to GitHub
+───────────────────────────────────────────────────────
+• If you don't have an account, click "Sign up"
+• Create a free account (takes 2 minutes)
+
+───────────────────────────────────────────────────────
+
+STEP 2: Create New Repository
+───────────────────────────────────────────────────────
+• Repository name: "marriage-proposal-cutu"
+• Description: "Marriage proposal website for Cutu"
+• Choose: ⚪ Private (recommended) or ⚪ Public
+• IMPORTANT: DO NOT check "Initialize with README"
+• Click: "Create repository" (green button)
+
+───────────────────────────────────────────────────────
+
+STEP 3: Upload Files
+───────────────────────────────────────────────────────
+• On the new repository page, you'll see:
+  "Quick setup" section
+• Click: "uploading an existing file" link
+
+───────────────────────────────────────────────────────
+
+STEP 4: Select Files to Upload
+───────────────────────────────────────────────────────
+• Drag ALL files from: C:\Valantine\valentine-day-special
+• OR click "choose your files" and select all files
+
+FILES TO INCLUDE:
+✅ index.html
+✅ customize.json
+✅ README.md
+✅ All files in: img/, style/, script/, song/ folders
+✅ .gitignore
+✅ All .bat, .py, .txt, .md files
+
+FILES TO EXCLUDE (don't upload):
+❌ node_modules/ folder
+❌ dist/ folder (if exists)
+❌ build/ folder (if exists)
+❌ .pyc files
+❌ __pycache__/ folder
+
+───────────────────────────────────────────────────────
+
+STEP 5: Commit Changes
+───────────────────────────────────────────────────────
+• Scroll down
+• Commit message: "Initial commit: Marriage proposal"
+• Click: "Commit changes" (green button)
+
+───────────────────────────────────────────────────────
+
+✅ DONE! Your code is now on GitHub!
+
+───────────────────────────────────────────────────────
+
+OPTIONAL: Enable GitHub Pages (Live Website)
+───────────────────────────────────────────────────────
+1. Go to: Settings (top menu)
+2. Scroll to: "Pages" (left sidebar)
+3. Source: "Deploy from a branch"
+4. Branch: "main" / Folder: "/ (root)"
+5. Click: "Save"
+6. Wait 2-3 minutes
+7. Visit: https://YOUR_USERNAME.github.io/marriage-proposal-cutu
+
+───────────────────────────────────────────────────────
+
+TO SHARE:
+───────────────────────────────────────────────────────
+• Private repo: Share link + add person as collaborator
+• Public repo: Share link directly
+• GitHub Pages: Share the live website URL
+
+───────────────────────────────────────────────────────
+
+Made with ❤️ for Cutu
+
+═══════════════════════════════════════════════════════

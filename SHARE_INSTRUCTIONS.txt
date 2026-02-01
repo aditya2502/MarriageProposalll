@@ -1,0 +1,48 @@
+═══════════════════════════════════════════════════════
+   💍 HOW TO SHARE AND RUN THE MARRIAGE PROPOSAL 💖
+═══════════════════════════════════════════════════════
+
+📦 TO SHARE THIS PROJECT:
+───────────────────────────────────────────────────────
+1. Zip the entire "valentine-day-special" folder
+2. Send the zip file to the person
+3. Tell them to extract it and follow instructions below
+
+───────────────────────────────────────────────────────
+
+🚀 EASIEST WAY TO RUN (For the person receiving it):
+───────────────────────────────────────────────────────
+
+OPTION 1 - Double Click Method (Easiest!):
+   → Just double-click "index.html"
+   → It will open in their browser automatically
+   → No installation needed!
+
+OPTION 2 - Using the Launcher (If Python is installed):
+   → Double-click "START.bat" (Windows)
+   → Or double-click "START.ps1" (PowerShell)
+   → The page will open automatically
+
+───────────────────────────────────────────────────────
+
+📋 WHAT THEY NEED:
+───────────────────────────────────────────────────────
+• A web browser (Chrome, Firefox, Edge, Safari - any browser!)
+• That's it! No other software needed for Option 1
+
+───────────────────────────────────────────────────────
+
+💡 TIPS:
+───────────────────────────────────────────────────────
+• If images don't show: Make sure all folders (img, style, script, song) 
+  are in the same folder as index.html
+  
+• For best experience: Use Option 2 (START.bat) if they have Python
+  
+• To customize: Edit "customize.json" file before sharing
+
+───────────────────────────────────────────────────────
+
+Made with ❤️ for Cutu
+
+═══════════════════════════════════════════════════════

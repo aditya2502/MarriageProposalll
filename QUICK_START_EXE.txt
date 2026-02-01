@@ -1,0 +1,48 @@
+═══════════════════════════════════════════════════════
+   💍 CREATE EXECUTABLE - QUICK START 💖
+═══════════════════════════════════════════════════════
+
+🚀 EASIEST WAY:
+───────────────────────────────────────────────────────
+Just double-click: MAKE_EXE.bat
+
+That's it! The .exe will be created automatically.
+
+───────────────────────────────────────────────────────
+
+📁 WHERE TO FIND IT:
+───────────────────────────────────────────────────────
+After running MAKE_EXE.bat, find your .exe at:
+   dist/MarriageProposal.exe
+
+───────────────────────────────────────────────────────
+
+📤 TO SHARE:
+───────────────────────────────────────────────────────
+1. Go to the "dist" folder
+2. Send "MarriageProposal.exe" to the person
+3. They just double-click it - no installation needed!
+
+───────────────────────────────────────────────────────
+
+💡 WHAT IT DOES:
+───────────────────────────────────────────────────────
+The .exe file:
+✅ Starts a web server automatically
+✅ Opens the proposal in browser
+✅ Contains everything (no extra files needed)
+✅ Works on any Windows computer
+
+───────────────────────────────────────────────────────
+
+⚠️ IF MAKE_EXE.bat DOESN'T WORK:
+───────────────────────────────────────────────────────
+1. Open Command Prompt in this folder
+2. Run: pip install pyinstaller
+3. Run: python create_exe.py
+
+───────────────────────────────────────────────────────
+
+Made with ❤️ for Cutu
+
+═══════════════════════════════════════════════════════

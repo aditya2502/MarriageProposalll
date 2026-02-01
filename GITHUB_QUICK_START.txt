@@ -1,0 +1,72 @@
+═══════════════════════════════════════════════════════
+   🚀 DEPLOY TO GITHUB - QUICK START 💖
+═══════════════════════════════════════════════════════
+
+📋 STEP 1: Install Git
+───────────────────────────────────────────────────────
+Download from: https://git-scm.com/downloads
+Install it (use default settings)
+
+───────────────────────────────────────────────────────
+
+📋 STEP 2: Create GitHub Account
+───────────────────────────────────────────────────────
+Sign up at: https://github.com
+(If you don't have one)
+
+───────────────────────────────────────────────────────
+
+📋 STEP 3: Create Repository on GitHub
+───────────────────────────────────────────────────────
+1. Go to: https://github.com/new
+2. Repository name: "marriage-proposal-cutu"
+3. Choose: Private (recommended) or Public
+4. Click: "Create repository"
+5. DON'T initialize with README
+
+───────────────────────────────────────────────────────
+
+📋 STEP 4: Upload Files (Easiest Method)
+───────────────────────────────────────────────────────
+1. On your new repository page
+2. Click: "uploading an existing file"
+3. Drag ALL files from valentine-day-special folder
+4. EXCLUDE: node_modules, dist, build folders
+5. Click: "Commit changes"
+
+✅ DONE! Your code is on GitHub!
+
+───────────────────────────────────────────────────────
+
+🌐 OPTIONAL: Enable GitHub Pages
+───────────────────────────────────────────────────────
+1. Go to: Settings → Pages
+2. Source: "Deploy from a branch"
+3. Branch: "main" / folder: "/ (root)"
+4. Click: "Save"
+5. Wait 2-3 minutes
+6. Visit: https://YOUR_USERNAME.github.io/marriage-proposal-cutu
+
+───────────────────────────────────────────────────────
+
+💡 ALTERNATIVE: Use GitHub Desktop
+───────────────────────────────────────────────────────
+1. Download: https://desktop.github.com/
+2. Install and sign in
+3. File → Add Local Repository
+4. Select: valentine-day-special folder
+5. Click: "Publish repository"
+
+───────────────────────────────────────────────────────
+
+📤 TO SHARE:
+───────────────────────────────────────────────────────
+• Private repo: Share link + add as collaborator
+• Public repo: Share link directly
+• GitHub Pages: Share the live website URL
+
+───────────────────────────────────────────────────────
+
+Made with ❤️ for Cutu
+
+═══════════════════════════════════════════════════════

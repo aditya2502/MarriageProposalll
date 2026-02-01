@@ -1,39 +1,83 @@
 <h1 align="center">
-    Happy Valentine Day :)
+    💍 Marriage Proposal 💖
 </h1>
 
-## Valentine's Day Special 💖
-Welcome to the Valentine's Day Special repository! This project is a simple web page designed to celebrate Valentine's Day with your loved ones. It features a heartfelt message, animated balloons, and a special song to set the mood.
+## Will You Marry Me? 💍
 
-## Features
-Personalized greeting with the recipient's name.
-Animated balloons and decorative elements.
-Heartwarming message to express your feelings.
-Embedded audio player with a romantic song.
-Easy customization for adding your own touch.
+A beautiful, interactive marriage proposal website with animations, music, and a special Yes/No button feature where the "No" button can't be clicked! 😊
 
-## Usage
-Clone the repository to your local machine:
+## Features ✨
 
-`git clone https://github.com/swapniltake1/valentine-day-special.git`
+- 💖 **Personalized Proposal**: Customize name, messages, and images
+- 🎈 **Beautiful Animations**: Animated balloons, hearts, and text effects
+- 🎵 **Romantic Music**: Embedded audio player with background music
+- 💍 **Interactive Buttons**: Yes/No buttons with special "No" button behavior
+- 📱 **Responsive Design**: Works on desktop, tablet, and mobile
+- 🚀 **Easy to Share**: Can be run standalone or deployed online
 
-Open index.html in your web browser.
-Enjoy the Valentine's Day Special with your loved ones!
+## Quick Start 🚀
 
-## Customize
-Feel free to customize the content to suit your preferences:
+### Option 1: Direct Browser (Easiest)
+1. Download or clone this repository
+2. Double-click `index.html`
+3. The proposal page opens in your browser!
 
-Greeting: Modify the greeting message in index.html.
+### Option 2: With Server
+1. Double-click `START.bat` (Windows)
+2. Or run: `python -m http.server 7777`
+3. Open `http://localhost:7777` in your browser
 
-Song: Replace the existing song (song.mp3) with your preferred romantic track.
+### Option 3: Create Executable
+1. Double-click `MAKE_EXE.bat`
+2. Find the .exe in `dist/MarriageProposal.exe`
+3. Share the .exe file - it's standalone!
 
-Images: Add or replace images in the img directory to personalize the experience.
+## Customization 🎨
 
+Edit `customize.json` to personalize:
+- **name**: Recipient's name
+- **greetingText**: Opening message
+- **wishText**: Proposal message
+- **imagePath**: Path to your image
 
-## Contributing
+## Deploy to GitHub 🌐
 
-If you have any idea to make it more interesting, feel free to send a PR, or create an issue for a feature request.
+See `DEPLOY_TO_GITHUB.md` for detailed instructions.
 
-Stay happy and keep the people you care about happy. :)
+Quick steps:
+1. Install Git: https://git-scm.com/downloads
+2. Create repository on GitHub
+3. Push your code
+4. Enable GitHub Pages for live website
+
+## Files Structure 📁
+
+```
+valentine-day-special/
+├── index.html          # Main HTML file
+├── customize.json      # Customization settings
+├── script/main.js      # JavaScript animations
+├── style/style.css    # Styling
+├── img/               # Images folder
+├── song/              # Audio files
+├── START.bat          # Quick launcher
+├── MAKE_EXE.bat       # Create executable
+└── DEPLOY_TO_GITHUB.md # Deployment guide
+```
+
+## Technologies Used 💻
+
+- HTML5
+- CSS3
+- JavaScript (GSAP for animations)
+- Python (for server/executable)
+
+## License 📄
+
+MIT License - Feel free to use and customize for your special proposal!
+
+---
+
+Made with ❤️ for Cutu 💍
 
 
